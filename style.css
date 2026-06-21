@@ -1,0 +1,27 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: darkblue;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button{
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+#resultado,
+#resultadoVotacao{
+    margin-top: 15px;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+}
